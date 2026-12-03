@@ -51,16 +51,3 @@
 | **[SENTINEL-MAIL](https://github.com/nagamutyalu/SentinelMail_Forensic_Platform)** | End-to-end AI email threat & forensic platform with RFC-5322 parsing, live SPF/DKIM/DMARC checks, **96.4% accuracy** phishing detection, GeoIP map & Vis.js graphs | `Python` `FastAPI` `Scikit-learn` `Leaflet.js` `Vis.js` |
 | **[StockPredict AI](https://github.com/nagamutyalu)** | Stock forecasting & alert system using Lasso (L1) feature selection and Random Forest (**R² = 0.91**) served to a React dashboard | `Python` `XGBoost` `Scikit-learn` `FastAPI` `React` |
 | **[MarketMind AI](https://github.com/nagamutyalu)** | Multi-role business analytics & inventory dashboard with automated CSV validation and Docker Compose deployment | `Python` `FastAPI` `React` `Docker` |
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nagamutyalu&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nagamutyalu&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=nagamutyalu&theme=tokyonight&hide_border=true" />
-</div>
